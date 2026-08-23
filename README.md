@@ -35,6 +35,37 @@ The project uses object-oriented design to separate responsibilities between boo
 
 The project uses `match/case` and the `X | None` type-hint syntax.
 
+
+## Example Session
+
+```
+Select an option: 1
+1. Add books from the library
+2. Remove books from the library
+select option :1
+enter the title : Dune
+enter the author  : Frank Herbert
+enter the isbn : 9780441172719
+
+Select an option: 2
+1. Member already exist
+2. Register new members
+select option : 2
+enter your name  : Alex
+enter your member id  : 001
+Name :Alex ,ID : 001 registered successfully
+
+Select an option: 3
+1. check availability
+2. add to member's borrowed list
+select option : 2
+enter your name or member_id : Alex
+enter the isbn of book 9780441172719
+ Title :Dune is available
+ borrowed successfully
+```
+
+
 ### Run the Application
 
 Clone the repository:
