@@ -40,5 +40,5 @@ The project uses `match/case` and the `X | None` type-hint syntax.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/library-management-system.git
+git clone https://github.com/Dhirajsingh77/library-management-system.git
 cd library-management-system
